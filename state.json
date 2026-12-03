@@ -1,6 +1,7 @@
 {
  "seen": [
   "/woning/akerkhof-groningen-2905",
+  "/woning/aweg-groningen-2014",
   "/woning/boterdiep-groningen-2908",
   "/woning/eerste-hunzestraat-groningen-2728",
   "/woning/friesestraatweg-groningen-2749",
@@ -39,7 +40,8 @@
   "/woning/jc-kapteynlaan-groningen-2877": "appartement",
   "/woning/oosterstraat-groningen-2858": "appartement",
   "/woning/poelestraat-groningen-2789": "appartement",
-  "/woning/poelestraat-groningen-2790": "appartement"
+  "/woning/poelestraat-groningen-2790": "appartement",
+  "/woning/aweg-groningen-2014": "appartement"
  },
  "alerted": []
 }
