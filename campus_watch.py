@@ -60,6 +60,11 @@ def fetch(url, attempts=3):
         try:
             with urllib.request.urlopen(req, timeout=20) as resp:
                 return resp.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            if exc.code < 500 or attempt == attempts:
+                raise  # 403/404 etc: retrying just annoys them more
+            log(f"fetch retry {attempt}/{attempts - 1} for {url}: {exc!r}")
+            time.sleep(5 * attempt)
         except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             if attempt == attempts:
                 raise
